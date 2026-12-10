@@ -159,9 +159,6 @@ currently:
   <img src="https://streak-stats.demolab.com?user=DAKSHGOEL-DROID&theme=tokyonight&hide_border=true&background=0D1025&ring=00F5D4&fire=F15BB5&currStreakLabel=00F5D4&sideLabels=CBD5E1&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" />
 </p>
 
-<!-- Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=DAKSHGOEL-DROID&bg_color=0d1025&color=00f5d4&line=9b5de5&point=f15bb5&area=true&hide_border=true&custom_title=CONTRIBUTION%20PULSE" width="94%" alt="Activity Graph" />
-
 </div>
 
 <br />
