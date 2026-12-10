@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="100%" height="320" role="img" aria-label="Animated Tech Stack Orbital Constellation">
+  <defs>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00f5d4" stop-opacity="0.35"/>
+      <stop offset="60%" stop-color="#9b5de5" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#060812" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a14"/>
+      <stop offset="100%" stop-color="#11162b"/>
+    </linearGradient>
+    <filter id="neonGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .label {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 11.5px;
+      font-weight: 700;
+      fill: #f8fafc;
+    }
+    .heading {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+      fill: #e2e8f0;
+      letter-spacing: 1.5px;
+    }
+    .sub {
+      font-family: "SFMono-Regular", Consolas, monospace;
+      font-size: 12px;
+      fill: #94a3b8;
+    }
+    .orbit-inner {
+      transform-origin: 245px 160px;
+      animation: spinCW 22s linear infinite;
+    }
+    .counter-inner {
+      animation: spinCCW 22s linear infinite;
+    }
+    .orbit-outer {
+      transform-origin: 245px 160px;
+      animation: spinCCW 34s linear infinite;
+    }
+    .counter-outer {
+      animation: spinCW 34s linear infinite;
+    }
+    @keyframes spinCW {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spinCCW {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+  </style>
+
+  <rect x="1" y="1" width="898" height="318" rx="16" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Left Side: Orbital Constellation -->
+  <circle cx="245" cy="160" r="145" fill="url(#coreGlow)"/>
+  <circle cx="245" cy="160" r="68" fill="none" stroke="#00f5d4" stroke-width="1" stroke-dasharray="6 6" opacity="0.45"/>
+  <circle cx="245" cy="160" r="115" fill="none" stroke="#9b5de5" stroke-width="1" stroke-dasharray="10 8" opacity="0.45"/>
+
+  <!-- Central Core -->
+  <circle cx="245" cy="160" r="28" fill="#0d1326" stroke="#00f5d4" stroke-width="2" filter="url(#neonGlow)"/>
+  <text x="245" y="164" text-anchor="middle" class="label" fill="#00f5d4">STACK</text>
+
+  <!-- Inner Orbit Nodes (r=68 around 245,160) -->
+  <g class="orbit-inner">
+    <!-- Top: 245, 92 -->
+    <g transform="translate(245, 92)">
+      <g class="counter-inner">
+        <rect x="-26" y="-13" width="52" height="26" rx="13" fill="#0f172a" stroke="#00f5d4" stroke-width="1.4"/>
+        <text x="0" y="4" text-anchor="middle" class="label">TS</text>
+      </g>
+    </g>
+    <!-- Bottom Left: 186, 194 -->
+    <g transform="translate(186, 194)">
+      <g class="counter-inner">
+        <rect x="-28" y="-13" width="56" height="26" rx="13" fill="#0f172a" stroke="#00bbf9" stroke-width="1.4"/>
+        <text x="0" y="4" text-anchor="middle" class="label">PY</text>
+      </g>
+    </g>
+    <!-- Bottom Right: 304, 194 -->
+    <g transform="translate(304, 194)">
+      <g class="counter-inner">
+        <rect x="-28" y="-13" width="56" height="26" rx="13" fill="#0f172a" stroke="#f15bb5" stroke-width="1.4"/>
+        <text x="0" y="4" text-anchor="middle" class="label">JS</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Outer Orbit Nodes (r=115 around 245,160) -->
+  <g class="orbit-outer">
+    <!-- Top Right: 326, 79 -->
+    <g transform="translate(326, 79)">
+      <g class="counter-outer">
+        <rect x="-32" y="-13" width="64" height="26" rx="13" fill="#0f172a" stroke="#9b5de5" stroke-width="1.4"/>
+        <text x="0" y="4" text-anchor="middle" class="label">NEXT.JS</text>
+      </g>
+    </g>
+    <!-- Right: 360, 160 -->
+    <g transform="translate(360, 160)">
+      <g class="counter-outer">
+        <rect x="-36" y="-13" width="72" height="26" rx="13" fill="#0f172a" stroke="#00f5d4" stroke-width="1.4"/>
+        <text x="0" y="4" text-anchor="middle" class="label">SUPABASE</text>
+      </g>
+    </g>
+    <!-- Bottom: 245, 275 -->
+    <g transform="translate(245, 275)">
+      <g class="counter-outer">
+        <rect x="-38" y="-13" width="76" height="26" rx="13" fill="#0f172a" stroke="#fee440" stroke-width="1.4"/>
+        <text x="0" y="4" text-anchor="middle" class="label">HTML/CSS</text>
+      </g>
+    </g>
+    <!-- Left: 130, 160 -->
+    <g transform="translate(130, 160)">
+      <g class="counter-outer">
+        <rect x="-30" y="-13" width="60" height="26" rx="13" fill="#0f172a" stroke="#f15bb5" stroke-width="1.4"/>
+        <text x="0" y="4" text-anchor="middle" class="label">REACT</text>
+      </g>
+    </g>
+    <!-- Top Left: 164, 79 -->
+    <g transform="translate(164, 79)">
+      <g class="counter-outer">
+        <rect x="-36" y="-13" width="72" height="26" rx="13" fill="#0f172a" stroke="#00bbf9" stroke-width="1.4"/>
+        <text x="0" y="4" text-anchor="middle" class="label">TAILWIND</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Vertical Divider -->
+  <line x1="455" y1="36" x2="455" y2="284" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Right Side: Live Proficiency Bars -->
+  <text x="492" y="56" class="heading">CORE TOOLKIT</text>
+  <text x="492" y="76" class="sub">TECHNOLOGIES I BUILD WITH</text>
+
+  <!-- Bar 1 -->
+  <text x="492" y="114" class="label" fill="#00f5d4">PYTHON PROGRAMMING</text>
+  <text x="854" y="114" text-anchor="end" class="sub">CORE</text>
+  <rect x="492" y="122" width="362" height="10" rx="5" fill="#1e293b"/>
+  <rect x="492" y="122" width="320" height="10" rx="5" fill="#00f5d4">
+    <animate attributeName="width" values="0;320" dur="1.4s" fill="freeze"/>
+  </rect>
+
+  <!-- Bar 2 -->
+  <text x="492" y="160" class="label" fill="#00bbf9">WEB DEV (HTML, CSS, JS, TS)</text>
+  <text x="854" y="160" text-anchor="end" class="sub">CORE</text>
+  <rect x="492" y="168" width="362" height="10" rx="5" fill="#1e293b"/>
+  <rect x="492" y="168" width="315" height="10" rx="5" fill="#00bbf9">
+    <animate attributeName="width" values="0;315" dur="1.6s" fill="freeze"/>
+  </rect>
+
+  <!-- Bar 3 -->
+  <text x="492" y="206" class="label" fill="#9b5de5">NEXT.JS, REACT &amp; TAILWIND</text>
+  <text x="854" y="206" text-anchor="end" class="sub">ACTIVE</text>
+  <rect x="492" y="214" width="362" height="10" rx="5" fill="#1e293b"/>
+  <rect x="492" y="214" width="295" height="10" rx="5" fill="#9b5de5">
+    <animate attributeName="width" values="0;295" dur="1.8s" fill="freeze"/>
+  </rect>
+
+  <!-- Bar 4 -->
+  <text x="492" y="252" class="label" fill="#f15bb5">SUPABASE &amp; ELECTRON</text>
+  <text x="854" y="252" text-anchor="end" class="sub">BUILDING</text>
+  <rect x="492" y="260" width="362" height="10" rx="5" fill="#1e293b"/>
+  <rect x="492" y="260" width="275" height="10" rx="5" fill="#f15bb5">
+    <animate attributeName="width" values="0;275" dur="2.0s" fill="freeze"/>
+  </rect>
+</svg>

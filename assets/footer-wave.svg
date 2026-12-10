@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="100%" height="170" role="img" aria-label="Animated Holographic Wave Footer">
+  <defs>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f5d4"/>
+      <stop offset="50%" stop-color="#9b5de5"/>
+      <stop offset="100%" stop-color="#f15bb5"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f15bb5"/>
+      <stop offset="50%" stop-color="#00bbf9"/>
+      <stop offset="100%" stop-color="#00f5d4"/>
+    </linearGradient>
+    <clipPath id="footerClip">
+      <rect x="0" y="0" width="1200" height="170" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .signoff {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 15px;
+      font-weight: 700;
+      fill: #f8fafc;
+      letter-spacing: 2px;
+    }
+    .subsign {
+      font-family: "SFMono-Regular", Consolas, monospace;
+      font-size: 12px;
+      fill: #cbd5e1;
+      letter-spacing: 1.5px;
+    }
+  </style>
+
+  <g clip-path="url(#footerClip)">
+    <rect width="1200" height="170" fill="#060812"/>
+
+    <!-- Back Wave (2400px seamless double period) -->
+    <g opacity="0.38">
+      <path d="M0,75 C200,20 400,130 600,75 C800,20 1000,130 1200,75 C1400,20 1600,130 1800,75 C2000,20 2200,130 2400,75 L2400,170 L0,170 Z" fill="url(#waveGrad2)">
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="9s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- Front Wave -->
+    <g opacity="0.58">
+      <path d="M0,92 C180,140 420,40 600,92 C780,140 1020,40 1200,92 C1380,140 1620,40 1800,92 C1980,140 2220,40 2400,92 L2400,170 L0,170 Z" fill="url(#waveGrad1)">
+        <animateTransform attributeName="transform" type="translate" from="-1200 0" to="0 0" dur="7s" repeatCount="indefinite"/>
+      </path>
+    </g>
+
+    <!-- Floating Particles -->
+    <circle cx="180" cy="45" r="2.2" fill="#00f5d4">
+      <animate attributeName="cy" values="45;25;45" dur="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="520" cy="38" r="1.8" fill="#f15bb5">
+      <animate attributeName="cy" values="38;20;38" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.9;0.2" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="880" cy="44" r="2.4" fill="#00bbf9">
+      <animate attributeName="cy" values="44;24;44" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1050" cy="36" r="2" fill="#fee440">
+      <animate attributeName="cy" values="36;18;36" dur="2.9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.2;0.95;0.2" dur="2.9s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Footer Signoff Text -->
+    <text x="600" y="114" text-anchor="middle" class="signoff">THANKS FOR DROPPING BY // LET'S BUILD SOMETHING UNFORGETTABLE</text>
+    <text x="600" y="138" text-anchor="middle" class="subsign">⭐ STAR A REPO IF YOU FOUND SOMETHING USEFUL</text>
+  </g>
+</svg>

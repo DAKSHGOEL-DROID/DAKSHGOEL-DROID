@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="100%" height="280" role="img" aria-label="Animated Terminal Bio Card">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="barGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f5d4"/>
+      <stop offset="100%" stop-color="#00bbf9"/>
+    </linearGradient>
+    <linearGradient id="barGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9b5de5"/>
+      <stop offset="100%" stop-color="#f15bb5"/>
+    </linearGradient>
+    <clipPath id="line1Clip">
+      <rect x="34" y="66" width="0" height="24">
+        <animate attributeName="width" values="0;520;520" keyTimes="0;0.18;1" dur="9s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="line2Clip">
+      <rect x="34" y="96" width="0" height="24">
+        <animate attributeName="width" values="0;0;640;640" keyTimes="0;0.18;0.38;1" dur="9s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="line3Clip">
+      <rect x="34" y="126" width="0" height="24">
+        <animate attributeName="width" values="0;0;700;700" keyTimes="0;0.38;0.58;1" dur="9s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="line4Clip">
+      <rect x="34" y="156" width="0" height="24">
+        <animate attributeName="width" values="0;0;740;740" keyTimes="0;0.58;0.78;1" dur="9s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 14.5px;
+    }
+    .titlebar {
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      font-size: 12px;
+      fill: #94a3b8;
+    }
+    .cursor {
+      animation: blink 0.85s step-end infinite;
+    }
+    @keyframes blink {
+      0%, 50% { opacity: 1; }
+      51%, 100% { opacity: 0; }
+    }
+  </style>
+
+  <!-- Window Frame -->
+  <rect x="1" y="1" width="898" height="278" rx="14" fill="url(#termBg)" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Top Bar -->
+  <path d="M1,15 Q1,1 15,1 L885,1 Q899,1 899,15 L899,40 L1,40 Z" fill="#1e293b" fill-opacity="0.75"/>
+  <line x1="1" y1="40" x2="899" y2="40" stroke="#334155" stroke-width="1"/>
+
+  <!-- Window Controls -->
+  <circle cx="24" cy="20" r="6" fill="#ff5f56"/>
+  <circle cx="44" cy="20" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="20" r="6" fill="#27c93f"/>
+  <text x="450" y="24" text-anchor="middle" class="titlebar">zsh — DAKSHGOEL-DROID@devbox:~</text>
+
+  <!-- Animated Typing Lines -->
+  <g clip-path="url(#line1Clip)">
+    <text x="34" y="84" class="mono">
+      <tspan fill="#00f5d4">❯</tspan>
+      <tspan fill="#f15bb5"> whoami</tspan>
+      <tspan fill="#94a3b8"> --verbose</tspan>
+    </text>
+  </g>
+
+  <g clip-path="url(#line2Clip)">
+    <text x="34" y="114" class="mono">
+      <tspan fill="#7dd3fc">role:</tspan>
+      <tspan fill="#e2e8f0"> 1st-Year BTech CS @ Bennett University</tspan>
+    </text>
+  </g>
+
+  <g clip-path="url(#line3Clip)">
+    <text x="34" y="144" class="mono">
+      <tspan fill="#7dd3fc">stack:</tspan>
+      <tspan fill="#e2e8f0"> Python • HTML/CSS • JS/TS • Next.js • Supabase</tspan>
+    </text>
+  </g>
+
+  <g clip-path="url(#line4Clip)">
+    <text x="34" y="174" class="mono">
+      <tspan fill="#7dd3fc">motto:</tspan>
+      <tspan fill="#fee440"> "Learning by building real projects, one commit at a time."</tspan>
+    </text>
+  </g>
+
+  <!-- Active Prompt + Blinking Cursor -->
+  <text x="34" y="206" class="mono">
+    <tspan fill="#00f5d4">❯</tspan>
+    <tspan fill="#cbd5e1"> ./ship_fast.sh --with-coffee</tspan>
+  </text>
+  <rect x="292" y="192" width="9" height="17" fill="#00f5d4" class="cursor"/>
+
+  <!-- Bottom Live Telemetry Bars -->
+  <line x1="34" y1="226" x2="866" y2="226" stroke="#1e293b" stroke-width="1"/>
+
+  <text x="34" y="252" class="titlebar" fill="#00f5d4">CAFFEINE</text>
+  <rect x="112" y="242" width="210" height="10" rx="5" fill="#1e293b"/>
+  <rect x="112" y="242" width="175" height="10" rx="5" fill="url(#barGrad1)">
+    <animate attributeName="width" values="145;204;168;204;145" dur="4.5s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="355" y="252" class="titlebar" fill="#f15bb5">SHIP_MODE</text>
+  <rect x="442" y="242" width="210" height="10" rx="5" fill="#1e293b"/>
+  <rect x="442" y="242" width="190" height="10" rx="5" fill="url(#barGrad2)">
+    <animate attributeName="width" values="160;210;180;210;160" dur="3.8s" repeatCount="indefinite"/>
+  </rect>
+
+  <circle cx="710" cy="247" r="4.5" fill="#27c93f">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="722" y="252" class="titlebar" fill="#cbd5e1">UPTIME 99.98%</text>
+</svg>
